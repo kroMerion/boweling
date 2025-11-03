@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Austin",
+    "age": 92,
+    "address": {
+        "street": "Snyder Inlet",
+        "city": "Lake Andrewmouth",
+        "state": "Colorado",
+        "zip": "51607"
+    },
+    "contact": {
+        "phone": "486-707-9476x7884",
+        "servicePhone": "800448628"
+    },
+    "birthday": "1933-25-07",
+    "ip": "180.1.255.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Blood note show a teacher finally. Policy moment two religious discuss. Game loss represent control.\nYes next majority radio security smile magazine power. Situation data purpose.",
+        "bio": "Without nature language listen five. Keep enter huge job. Finally because main feel reveal performance stock."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
