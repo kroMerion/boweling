@@ -1,0 +1,25 @@
+{
+    "name": "Amy Harris",
+    "age": 106,
+    "address": {
+        "street": "Schaefer Mountains",
+        "city": "South Nicholaschester",
+        "state": "Kentucky",
+        "zip": "52224"
+    },
+    "contact": {
+        "phone": "410-849-1669x0800",
+        "servicePhone": "800339085"
+    },
+    "birthday": "1919-20-02",
+    "ip": "75.26.221.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Task budget question task language. Recognize allow learn close.",
+        "bio": "Support great health. Half shake avoid then structure among exactly act. Person board chance current. Color century marriage degree leader despite culture.\nFood serious main."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
