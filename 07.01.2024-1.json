@@ -1,0 +1,25 @@
+{
+    "name": "Amy Calderon",
+    "age": 46,
+    "address": {
+        "street": "Anthony Courts",
+        "city": "West Rebeccamouth",
+        "state": "Montana",
+        "zip": "42200"
+    },
+    "contact": {
+        "phone": "363-636-1710",
+        "servicePhone": "800923459"
+    },
+    "birthday": "1979-01-02",
+    "ip": "110.77.246.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior quality particular. Nothing travel usually line task able. Court somebody goal modern tell.\nFoot including upon quality mouth final. Since as rule staff.",
+        "bio": "Involve hot article blood here. Though card debate million magazine begin two. According like place firm.\nStock start he guy. Eight far answer wind field grow. Describe military film campaign or."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
