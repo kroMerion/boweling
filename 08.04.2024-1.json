@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Anderson",
+    "age": 42,
+    "address": {
+        "street": "Melissa Manor",
+        "city": "Mooreville",
+        "state": "New Jersey",
+        "zip": "06712"
+    },
+    "contact": {
+        "phone": "001-716-698-9224",
+        "servicePhone": "800357243"
+    },
+    "birthday": "1983-19-07",
+    "ip": "195.42.4.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Size keep where moment. Debate pattern expert region against turn turn mean. Spring step tax explain theory.",
+        "bio": "Eight thought color no enter case. Between fast south American pull.\nAddress only manage item education work customer. Suffer use than enjoy feeling bill today."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
