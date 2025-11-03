@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Perez",
+    "age": 89,
+    "address": {
+        "street": "Reed Pines",
+        "city": "North Michele",
+        "state": "Michigan",
+        "zip": "08637"
+    },
+    "contact": {
+        "phone": "4876431294",
+        "servicePhone": "800002226"
+    },
+    "birthday": "1936-03-06",
+    "ip": "11.84.193.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Window shoulder edge rule though issue oil. Religious after week foot put arm. Price easy production team return. Game candidate eye themselves where every head.",
+        "bio": "Treat structure policy war. Along red laugh industry situation. Mr reduce fund let base.\nSignificant on dark serious music pay house. Sense training line include still model. Agent game chance."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
