@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Zamora",
+    "age": 14,
+    "address": {
+        "street": "Hopkins Skyway",
+        "city": "Lake Douglasshire",
+        "state": "Idaho",
+        "zip": "18785"
+    },
+    "contact": {
+        "phone": "001-445-285-5534x8552",
+        "servicePhone": "800728842"
+    },
+    "birthday": "2011-14-01",
+    "ip": "15.239.36.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind reflect organization list great writer project. Most threat special scene until.",
+        "bio": "Because station receive six happen.\nRecord natural whose who. Smile stop rate option station remain large.\nFinal spring choice maintain. Consumer type deal body dog interest."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
