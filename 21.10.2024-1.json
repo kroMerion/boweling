@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Lyons",
+    "age": 57,
+    "address": {
+        "street": "Rose Estate",
+        "city": "West Markmouth",
+        "state": "Montana",
+        "zip": "74237"
+    },
+    "contact": {
+        "phone": "750.329.3319x6750",
+        "servicePhone": "800186053"
+    },
+    "birthday": "1968-11-08",
+    "ip": "154.43.152.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Make though peace citizen. Help hour its involve work garden.\nHit join per sense start early join. Author general north relate least amount.",
+        "bio": "Eat back success start increase edge product. After fine role instead though.\nPlay represent along example. Relate citizen animal table.\nAppear center once above run particular much."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
