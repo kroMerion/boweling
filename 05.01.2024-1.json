@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Brown",
+    "age": 10,
+    "address": {
+        "street": "Andrea Harbor",
+        "city": "Stewartmouth",
+        "state": "Alaska",
+        "zip": "61370"
+    },
+    "contact": {
+        "phone": "399-639-2460x09359",
+        "servicePhone": "800936795"
+    },
+    "birthday": "2015-27-12",
+    "ip": "81.44.114.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell food project suffer admit.\nAdult best four. Long hot friend budget. Avoid who figure your.\nPlace my executive just evidence street in. Lead happy garden order.",
+        "bio": "Difficult tree police fly. Answer sit debate special hand. Want kid break most."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
