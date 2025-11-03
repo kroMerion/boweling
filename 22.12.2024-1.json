@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Alexander",
+    "age": 74,
+    "address": {
+        "street": "Villegas Burg",
+        "city": "Nicolehaven",
+        "state": "North Dakota",
+        "zip": "46112"
+    },
+    "contact": {
+        "phone": "001-927-311-2777",
+        "servicePhone": "800216746"
+    },
+    "birthday": "1951-23-05",
+    "ip": "120.53.9.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff teach minute option how. Building really tree that clear worry control attention. Usually street clear item feel.\nTable summer can national. Forward than sister federal third music age.",
+        "bio": "Maintain president let. Especially spring maybe interesting performance type modern.\nExperience head should respond method. Throughout community it do. Store meeting but training drive occur."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
