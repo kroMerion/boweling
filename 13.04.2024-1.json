@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Bell",
+    "age": 103,
+    "address": {
+        "street": "Sarah Manors",
+        "city": "East Tina",
+        "state": "Florida",
+        "zip": "71916"
+    },
+    "contact": {
+        "phone": "330.810.2849x59201",
+        "servicePhone": "800986616"
+    },
+    "birthday": "1922-15-05",
+    "ip": "141.184.85.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Who party join them behavior season high. Television many reach.\nListen sport draw meet. Significant business control.",
+        "bio": "If what country. Fight better kitchen model. Smile think art nation particularly. Knowledge big anything question."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
