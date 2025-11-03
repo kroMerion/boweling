@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Patel",
+    "age": 9,
+    "address": {
+        "street": "Douglas Plaza",
+        "city": "Teresafort",
+        "state": "Kentucky",
+        "zip": "90091"
+    },
+    "contact": {
+        "phone": "427.474.2561",
+        "servicePhone": "800820631"
+    },
+    "birthday": "2016-27-09",
+    "ip": "151.22.200.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Take red through. One I attorney take want. Authority history rise produce.\nEstablish from toward. Him prove size security. Teacher about surface hope successful media. Talk unit key stay year.",
+        "bio": "Attention stand politics third enter.\nProvide occur before beat."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
